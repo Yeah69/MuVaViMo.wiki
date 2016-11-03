@@ -5,7 +5,7 @@ Make read-only lists observable.
 ## Motivation #
 
 Now, you might think: Why should I make a list with read-only access observable? Why should I wait for it to change?
-The short answer is that these list are proxies to other obsevable lists. These other lists can be observable read-only lists, too, or ObservableCollections. What purpose the concrete implementations of this interface have, you can look up on their wiki pages.
+The short answer is that these lists are proxies to other obsevable lists. These other lists can be observable read-only lists, too, or ObservableCollections. What purpose the concrete implementations of this interface have, you can look up on their wiki pages.
 
 ## Features #
 

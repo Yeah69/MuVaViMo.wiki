@@ -8,4 +8,4 @@ Let's assume that we have a Directory Model, a directory has subdirectories. So 
 
 I have done the old way before and that is the reason why I started the MuVaViMo project. If you have several tree-like classes on Model-side, than the old way feels tedious, repetitive...
 
-[My people need me! Stay tuned, to be continued...]
+[I must go! My people need me! Stay tuned, to be continued...]

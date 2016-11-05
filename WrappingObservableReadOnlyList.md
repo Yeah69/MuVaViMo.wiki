@@ -14,4 +14,6 @@ Actually, the inteface of the WrappingObservableReadOnlyList (IReadOnlyList<T>, 
 
 ## Example #
 
-    IObservableReadOnlyList<T> wrapA = new WrappingObservableReadOnlyList<TA>(new ObservableCollection<TA>());
+    IObservableReadOnlyList<T> wrapA = new WrappingObservableReadOnlyList<TA>(aObservableCollectionOfTypeTA);
+
+Note that TA is inheriting from T in this example. Thus, this is an example of the co-variance capability and also wrapA can only be read and observed. Modification have to be done on aObservableCollectionOfTypeTA, which could be a private field for encapsulation.

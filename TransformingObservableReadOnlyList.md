@@ -18,7 +18,7 @@ The purpose of this class is to represent an ObservableCollection or an IObserva
 
 Given that, the lambda expression representing the transformation would look simply like:
 
-   model => new ViewModel(model)
+    model => new ViewModel(model)
 
 Note that, this class has a private backing list of transformed objects unlike the ConcatenatingObservableReadOnlyList, which just references the source collections/lists. This is needed for direct read only accesses to the list, as it would not be possible to just delegate the accesses to the untransformed source collection/list.
 

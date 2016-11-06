@@ -7,7 +7,7 @@ Here, some general things.
 
 ## Topic of this project #
 
-WPF and MVVM is a great combination, but yet there are some inconvenient situation. I often encounter it with synchronizing the Model structures with the ViewModel structures. So the first three classes (ConcatenatingObservableReadOnlyList, TransformingObservableReadOnlyList and WrappingObservableReadOnlyList) and the first Interface (IObservableReadOnlyList) are dedicated to make synchronized structures Model- and ViewModel-sided easier.
+WPF and MVVM is a great combination, but yet there are some inconvenient situation. I often encounter it with synchronizing the Model structures with the ViewModel structures. So the first three classes (ConcatenatingObservableReadOnlyList, TransformingObservableReadOnlyList and WrappingObservableReadOnlyList) and the first Interface (IObservableReadOnlyList) of this project are dedicated to make synchronized structures Model- and ViewModel-sided easier.
 
 I definitly created this project out of egoistic purposes. I already used it in my current projects and will continue to do so. This means that in future this project maybe extended. Maybe something will follow, which has nothing to do with observable read-only lists. But this project will surely stay in MVVM.
 

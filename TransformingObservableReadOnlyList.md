@@ -12,7 +12,7 @@ Basically, this class is so generic that it is not limited to transforming Model
 
 ## Features #
 
-The purpose of this class is to represent an ObservableCollection or an IObservableReadOnlyList of one type as an IObservableReadOnlyList of another. To use it, there is a constraint: The user has to deliver the transformation logic from the source type to the result type himself. In the MVVM scenario usually the ViewModel is a kind of wrapper for the Model, which means that on an examplary constructor might look like:
+The purpose of this class is to represent an ObservableCollection or an IObservableReadOnlyList of one type as an IObservableReadOnlyList of another. To use it, there is a constraint: The user has to deliver the transformation logic from the source type to the result type himself. In the MVVM scenario usually the ViewModel is a kind of wrapper for the Model, which means that on an examplary constructor signature might look like:
 
     ViewModel(Model model)
 

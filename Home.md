@@ -15,6 +15,10 @@ I definitly created this project out of egoistic purposes. I already used it in 
 
 The name MuVaViMo is semi-random. It's just the MVVM abbreviation with some random vowels.
 
+## Structure of the Single Pages #
+
+Each page describing a class or an interface in this wiki has the same structure. They all have an Intention-, Motivation-, Features- and Examples-paragraph. The Intention is a short description of the purposes of the class. The Motivation is more elaborate in that manner. In the Features I go more technically into details. And finally in the Examples there is showcased how to use the class/interface.
+
 ## Combining the IObservableReadOnlyList classes #
 
 The three classes ConcatenatingObservableReadOnlyList, TransformingObservableReadOnlyList and WrappingObservableReadOnlyList all implement the IObservableReadOnlyList, and ConcatenatingObservableReadOnlyList and TransformingObservableReadOnlyList take IObservableReadOnlyList as soure lists. Thus, they can be combined arbitrarily. For example an ObservableCollection could be wrapped with the WrappingObservableReadOnlyList, which could be transformed with the TransformingObservableReadOnlyList, which could be concatenated with another IObservableReadOnlyList with the help of a ConcatenatingObservableReadOnlyList.

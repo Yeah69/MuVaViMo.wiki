@@ -32,4 +32,4 @@ Also, don't worry if the source collection already has some items before you put
         SubDirectories = TransformingObservableReadOnlyList<Directory, DirectoryViewModel>(directory.SubDirectorie, directory => new DirectoryViewModel(directory));
     }
 
-Please note that in this particular example you would only need to construct a ViewModel of the root Directory Model yourself somewhere in your code. Because the transforming logic in this example is naturally recursive.
+Please note that in this particular example you would **only** need to construct a ViewModel of the root Directory Model yourself somewhere in your code. **All** other ViewModels will be constructed by the TransformingObservableReadOnlyLists, because the transforming logic in this example is naturally recursive.
